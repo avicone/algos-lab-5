@@ -109,8 +109,6 @@ def print_tree(root, level=0, prefix="Корень: "):
 
 def input_tree():
     print("\n=== ВВОД БИНАРНОГО ДЕРЕВА ===")
-    print("Вводите узлы. Для каждого узла укажите значение и детей.")
-    print("Если ребенок отсутствует, введите 'нет' или 'None'")
     
     root_value = input("\nВведите значение корня: ")
     root = Node(int(root_value))
